@@ -30,7 +30,7 @@ At SAP Signavio, I work on fusing AI and business processes - using 'traditional
 
 <table><tr><td valign="top" width="50%">
 
-[![GitHub Streak](https://github-readme-streak-stats-vert-theta-83.vercel.app/?user=christianwarmuth&theme=transparent&border_radius=0)](https://github-readme-streak-stats-vert-theta-83.vercel.app/)
+[![GitHub Streak](https://github-readme-streak-stats-vert-theta-83.vercel.app/?user=christianwarmuth&theme=transparent&border_radius=0&hide_border=true)](https://github-readme-streak-stats-vert-theta-83.vercel.app/)
 
 </td><td valign="top" width="50%">
 <img src="https://github-stats-extended-one-delta.vercel.app/api?username=christianwarmuth&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" align="right" />
