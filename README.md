@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I`m Christian</h1>
+<h1 align="center">Hi 👋, I'm Christian</h1>
 
 <div align="center">
 <a href="https://github.com/christianwarmuth" target="_blank">
@@ -14,15 +14,15 @@
 
 <br />
 
-At SAP Signavio, I work on fusing AI and business processes - using 'traditional' and generative AI. <br /> Passionate about mentoring and creating accessible AI education. Let's connect!
+At SAP Signavio, I build agentic AI for business processes, from the first customer conversation to production. <br /> Passionate about mentoring and creating accessible AI education. Let's connect!
 
 **About me**
 
-- 💼 Senior AI Developer at [SAP Signavio](https://signavio.com/)
-- 🎓 Creator and teacher of three online courses on (generative) AI, 6m+ views • 50K participants, check the latest course [here](https://open.hpi.de/courses/kizukunft2023)
+- 💼 Senior AI Engineer at [SAP Signavio](https://signavio.com/), working on agentic systems, MCP and evaluation
+- 🎓 Creator and teacher of three free openHPI courses on (generative) AI: 57K+ participants, 6.9M+ item visits. Check out the latest course [here](https://open.hpi.de/courses/kizukunft2023)
+- 🎤 Talk: "About Processes and (Multi-)Agents" at the Reshaping Software With AI summit, Berlin 2025 ([recording](https://www.youtube.com/watch?v=Nsa0QdKyuMI))
 - ❤️ I love doing explorative [research on different AI-related topics and business processes](https://www.researchgate.net/profile/Christian-Warmuth-3), engineering software and [reading](https://www.goodreads.com/user/show/124342092-christian-warmuth)
-- 📝 I blog about AI, tech and innovation on [unhyped.io](https://unhyped.io)
-- 💬 For more personal projects and research, I also maintain a personal blog [here](https://christianwarmuth.de)
+- 📝 I write about AI, tech, research and personal projects on [christianwarmuth.de](https://christianwarmuth.de)
 
 ---
 
