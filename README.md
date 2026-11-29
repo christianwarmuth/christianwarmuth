@@ -14,13 +14,12 @@
 
 <br />
 
-At SAP Signavio, I build agentic AI for business processes, from the first customer conversation to production. <br /> Passionate about mentoring and creating accessible AI education. Let's connect!
+At SAP Signavio, I work on (agentic) AI for business process management and transformation, hands-on with customers from the first conversation to production. <br /> Passionate about mentoring and creating accessible AI education. Let's connect!
 
 **About me**
 
 - 💼 Senior AI Engineer at [SAP Signavio](https://signavio.com/), working on agentic systems, MCP and evaluation
 - 🎓 Creator and teacher of three free openHPI courses on (generative) AI: 57K+ participants, 6.9M+ item visits. Check out the latest course [here](https://open.hpi.de/courses/kizukunft2023)
-- 🎤 Talk: "About Processes and (Multi-)Agents" at the Reshaping Software With AI summit, Berlin 2025 ([recording](https://www.youtube.com/watch?v=Nsa0QdKyuMI))
 - ❤️ I love doing explorative [research on different AI-related topics and business processes](https://www.researchgate.net/profile/Christian-Warmuth-3), engineering software and [reading](https://www.goodreads.com/user/show/124342092-christian-warmuth)
 - 📝 I write about AI, tech, research and personal projects on [christianwarmuth.de](https://christianwarmuth.de)
 
